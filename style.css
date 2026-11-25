@@ -31,8 +31,13 @@ header p {
 
 /* Navigation */
 
+/* flex box */
 nav {
     margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
 }
 
 nav a {
@@ -44,6 +49,7 @@ nav a {
     border-radius: 20px;
 }
 
+/* hover effect */
 nav a:hover {
     background-color: white;
     color: #a0004f;
@@ -105,8 +111,10 @@ section img {
     object-fit: cover;
     margin: 10px;
     border-radius: 15px;
+    transition: transform 0.3s ease;
 }
 
+/* transition */
 section img:hover {
     transform: scale(1.05);
 }
@@ -332,4 +340,115 @@ section:last-child h2 {
         grid-template-columns: 1fr;
     }
 
+    
+}
+
+/* Mobile devices */
+@media (max-width: 599px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 5px 0;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    section {
+        padding: 25px;
+        margin-bottom: 25px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    section p,
+    section li {
+        font-size: 16px;
+    }
+
+    section img {
+        width: 100%;
+        height: auto;
+        margin: 5px 0;
+    }
+
+    .about-intro,
+    .story {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+    }
+
+    .about-text {
+        padding: 20px;
+    }
+
+    .team-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tablet devices */
+
+@media (min-width: 600px) and (max-width: 1024px) {
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    main {
+        padding: 25px;
+    }
+
+    section {
+        padding: 25px;
+    }
+
+    .about-intro,
+    .story {
+        grid-template-columns: 1fr 1fr;
+        padding: 50px 5%;
+    }
+
+    .team-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+/* Desktop devices */
+
+@media (min-width: 1025px) {
+
+    main {
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .team-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
