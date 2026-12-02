@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Enchanted Locks | Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Enchanted Locks</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Get in touch with Enchanted Locks using the form below.
+        </p>
+
+        <form id="contactForm">
+
+            <!-- NINA -->
+            <fieldset>
+                <legend>Nina</legend>
+
+                <label for="ninaName">Name:</label>
+                <input type="text" id="ninaName" name="ninaName" required>
+
+                <label for="ninaEmail">Email Address:</label>
+                <input type="email" id="ninaEmail" name="ninaEmail" required>
+
+                <label for="service">Service:</label>
+                <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option value="hair">Hair</option>
+                    <option value="nails">Nails</option>
+                    <option value="makeup">Makeup</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="inquiryType">Inquiry Type:</label>
+                <select id="inquiryType" name="inquiryType" required>
+                    <option value="">Select an inquiry type</option>
+                    <option value="booking">Booking</option>
+                    <option value="recommendations">Product Recommendations</option>
+                    <option value="general">General Questions</option>
+                </select>
+
+                <label for="ninaDetails">Additional Details:</label>
+                <textarea id="ninaDetails" name="ninaDetails" required></textarea>
+            </fieldset>
+
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
